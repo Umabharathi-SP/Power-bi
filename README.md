@@ -8,6 +8,8 @@ Here is a **clear project explanation** you can use for **Power BI interviews / 
 **Training Records Dashboard**
 
 <img width="1190" height="670" alt="Training Records Dashboard" src="https://github.com/user-attachments/assets/9d9d41a1-8a73-4a6a-9164-9a9817f0c42b" />
+<img width="1186" height="671" alt="Attendance Dashboard" src="https://github.com/user-attachments/assets/e8589f31-9fd3-46d3-8ac8-79ba8a787f84" />
+
 
 
 
