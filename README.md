@@ -5,11 +5,12 @@ Here is a **clear project explanation** you can use for **Power BI interviews / 
 ## 📊 **Training Records Dashboard – Power BI Project Explanation**
 
 ### 🔹 Project Title
+**Training Records Dashboard**
 
 <img width="1190" height="670" alt="Training Records Dashboard" src="https://github.com/user-attachments/assets/9d9d41a1-8a73-4a6a-9164-9a9817f0c42b" />
 
 
-**Training Records Dashboard**
+
 
 ### 🔹 Project Objective
 
@@ -25,7 +26,7 @@ The main objective of this project is to **analyze employee training performance
 
 ---
 
-## 📌 **Key KPIs (Top Cards)**
+ **Key KPIs (Top Cards)**
 
 1. **Training Modules – 6**
    Shows the total number of training modules available.
@@ -41,9 +42,9 @@ The main objective of this project is to **analyze employee training performance
 
 ---
 
-## 📈 **Visual Analysis**
+**Visual Analysis**
 
-### 1️⃣ **Module-wise Score**
+ **Module-wise Score**
 
 * Displays total scores achieved in each training module.
 * Helps identify **high-performing and low-performing modules**.
@@ -51,14 +52,14 @@ The main objective of this project is to **analyze employee training performance
 
 ---
 
-### 2️⃣ **Module-wise Employee Count**
+**Module-wise Employee Count**
 
 * Shows how many employees enrolled in each module.
 * Helps understand **employee interest and participation trends**.
 
 ---
 
-### 3️⃣ **Training Completed by Years**
+ **Training Completed by Years**
 
 * Pie chart showing training completions for **2023, 2024, and 2025**.
 * Each year contributes almost equally, indicating **consistent training activity**.
